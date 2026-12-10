@@ -1,0 +1,41 @@
+{
+  "name": "staleness-explorer",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Staleness Explorer - local scientific graph app for ransomware pay-or-restore staleness thresholds",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "prebuild": "node scripts/write-source-status.mjs",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "start": "npm run build && node scripts/serve-dist.mjs --open",
+    "serve": "node scripts/serve-dist.mjs",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:ui": "npm run build && playwright test",
+    "audit:math": "vite-node scripts/audit-math.ts",
+    "audit:evidence": "node scripts/collect-evidence.mjs",
+    "audit:zip": "node scripts/make-audit-zip.mjs",
+    "audit:all": "node scripts/run-audit.mjs"
+  },
+  "dependencies": {
+    "katex": "^0.16.22",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@types/adm-zip": "^0.5.7",
+    "@types/katex": "^0.16.7",
+    "@types/node": "^24.3.0",
+    "@types/react": "^19.1.12",
+    "@types/react-dom": "^19.1.9",
+    "@vitejs/plugin-react": "^5.0.2",
+    "adm-zip": "^0.6.1",
+    "typescript": "^5.9.2",
+    "vite": "^7.1.4",
+    "vitest": "^3.2.4"
+  }
+}
+

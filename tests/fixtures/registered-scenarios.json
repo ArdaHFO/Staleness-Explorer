@@ -1,0 +1,593 @@
+[
+    {
+        "fixtureId":  "R1",
+        "sourceFile":  "default-q-pd-S1.json",
+        "scenario":  {
+                         "id":  "S1",
+                         "label":  "Scenario S1",
+                         "xParam":  "q",
+                         "yParam":  "pd",
+                         "xWindow":  {
+                                         "min":  0,
+                                         "max":  1
+                                     },
+                         "yWindow":  {
+                                         "min":  0,
+                                         "max":  1
+                                     },
+                         "constants":  {
+                                           "pd":  0.8,
+                                           "q":  0.8,
+                                           "alpha":  0.1,
+                                           "R":  0.35,
+                                           "ell":  0.05,
+                                           "Cop":  0.1,
+                                           "B":  1,
+                                           "S":  1,
+                                           "Tb":  1,
+                                           "mu":  0,
+                                           "lambda":  1
+                                       },
+                         "targets":  [
+                                         0.12
+                                     ],
+                         "models":  [
+                                        "neutral"
+                                    ],
+                         "createdAt":  "2026-12-09T19:16:26.325Z"
+                     }
+    },
+    {
+        "fixtureId":  "R2",
+        "sourceFile":  "different-constants-same-pair-S1.json",
+        "scenario":  {
+                         "id":  "S1",
+                         "label":  "Scenario S1",
+                         "xParam":  "q",
+                         "yParam":  "pd",
+                         "xWindow":  {
+                                         "min":  0,
+                                         "max":  1
+                                     },
+                         "yWindow":  {
+                                         "min":  0,
+                                         "max":  1
+                                     },
+                         "constants":  {
+                                           "pd":  0.8,
+                                           "q":  0.8,
+                                           "alpha":  0.1,
+                                           "R":  0.35,
+                                           "ell":  0.05,
+                                           "Cop":  0.1,
+                                           "B":  1,
+                                           "S":  1,
+                                           "Tb":  1,
+                                           "mu":  0,
+                                           "lambda":  1
+                                       },
+                         "targets":  [
+                                         0.12
+                                     ],
+                         "models":  [
+                                        "neutral"
+                                    ],
+                         "createdAt":  "2026-12-09T19:16:28.787Z"
+                     }
+    },
+    {
+        "fixtureId":  "R3",
+        "sourceFile":  "different-constants-same-pair-S2.json",
+        "scenario":  {
+                         "xParam":  "q",
+                         "yParam":  "pd",
+                         "xWindow":  {
+                                         "min":  0,
+                                         "max":  1
+                                     },
+                         "yWindow":  {
+                                         "min":  0,
+                                         "max":  1
+                                     },
+                         "constants":  {
+                                           "pd":  0.8,
+                                           "q":  0.8,
+                                           "alpha":  0.1,
+                                           "R":  0.35,
+                                           "ell":  0.05,
+                                           "Cop":  0.1,
+                                           "B":  1,
+                                           "S":  1,
+                                           "Tb":  1,
+                                           "mu":  0,
+                                           "lambda":  1
+                                       },
+                         "targets":  [
+                                         0.12,
+                                         0.13,
+                                         0.14
+                                     ],
+                         "models":  [
+                                        "neutral",
+                                        "averse"
+                                    ],
+                         "createdAt":  "2026-12-09T19:16:29.807Z",
+                         "id":  "S2",
+                         "label":  "Scenario S2"
+                     }
+    },
+    {
+        "fixtureId":  "R4",
+        "sourceFile":  "different-constants-same-pair-S3.json",
+        "scenario":  {
+                         "xParam":  "q",
+                         "yParam":  "pd",
+                         "xWindow":  {
+                                         "min":  0,
+                                         "max":  1
+                                     },
+                         "yWindow":  {
+                                         "min":  0,
+                                         "max":  1
+                                     },
+                         "constants":  {
+                                           "pd":  0.8,
+                                           "q":  0.8,
+                                           "alpha":  0.1,
+                                           "R":  0.25,
+                                           "ell":  0.05,
+                                           "Cop":  0.1,
+                                           "B":  1,
+                                           "S":  1,
+                                           "Tb":  1,
+                                           "mu":  0,
+                                           "lambda":  1
+                                       },
+                         "targets":  [
+                                         0.12,
+                                         0.13,
+                                         0.14
+                                     ],
+                         "models":  [
+                                        "neutral",
+                                        "averse"
+                                    ],
+                         "createdAt":  "2026-12-09T19:16:32.810Z",
+                         "id":  "S3",
+                         "label":  "Scenario S3"
+                     }
+    },
+    {
+        "fixtureId":  "R5",
+        "sourceFile":  "empty-window-S3.json",
+        "scenario":  {
+                         "xParam":  "R",
+                         "yParam":  "q",
+                         "xWindow":  {
+                                         "min":  1.8,
+                                         "max":  2
+                                     },
+                         "yWindow":  {
+                                         "min":  0,
+                                         "max":  1
+                                     },
+                         "constants":  {
+                                           "pd":  1,
+                                           "q":  0.8,
+                                           "alpha":  0,
+                                           "R":  0.35,
+                                           "ell":  0,
+                                           "Cop":  0.5,
+                                           "B":  1,
+                                           "S":  1,
+                                           "Tb":  1,
+                                           "mu":  0,
+                                           "lambda":  2
+                                       },
+                         "targets":  [
+                                         0.2
+                                     ],
+                         "models":  [
+                                        "averse"
+                                    ],
+                         "createdAt":  "2026-12-09T19:16:45.975Z",
+                         "id":  "S3",
+                         "label":  "Scenario S3"
+                     }
+    },
+    {
+        "fixtureId":  "R6",
+        "sourceFile":  "full-area-S2.json",
+        "scenario":  {
+                         "xParam":  "lambda",
+                         "yParam":  "alpha",
+                         "xWindow":  {
+                                         "min":  0.001,
+                                         "max":  5
+                                     },
+                         "yWindow":  {
+                                         "min":  0,
+                                         "max":  1
+                                     },
+                         "constants":  {
+                                           "pd":  0.8,
+                                           "q":  0.8,
+                                           "alpha":  0.1,
+                                           "R":  0.496,
+                                           "ell":  0,
+                                           "Cop":  0.5,
+                                           "B":  0,
+                                           "S":  1,
+                                           "Tb":  1,
+                                           "mu":  0,
+                                           "lambda":  1
+                                       },
+                         "targets":  [
+                                         0.12
+                                     ],
+                         "models":  [
+                                        "neutral"
+                                    ],
+                         "createdAt":  "2026-12-09T19:16:51.975Z",
+                         "id":  "S2",
+                         "label":  "Scenario S2"
+                     }
+    },
+    {
+        "fixtureId":  "R7",
+        "sourceFile":  "full-line-lambda-mu-S2.json",
+        "scenario":  {
+                         "xParam":  "lambda",
+                         "yParam":  "mu",
+                         "xWindow":  {
+                                         "min":  0.001,
+                                         "max":  5
+                                     },
+                         "yWindow":  {
+                                         "min":  0,
+                                         "max":  5
+                                     },
+                         "constants":  {
+                                           "pd":  0.8,
+                                           "q":  0.8,
+                                           "alpha":  0.1,
+                                           "R":  0.35,
+                                           "ell":  0.05,
+                                           "Cop":  0.1,
+                                           "B":  1,
+                                           "S":  1,
+                                           "Tb":  1,
+                                           "mu":  0,
+                                           "lambda":  1
+                                       },
+                         "targets":  [
+                                         0.12
+                                     ],
+                         "models":  [
+                                        "neutral"
+                                    ],
+                         "createdAt":  "2026-12-09T19:16:48.891Z",
+                         "id":  "S2",
+                         "label":  "Scenario S2"
+                     }
+    },
+    {
+        "fixtureId":  "R8",
+        "sourceFile":  "overlay-rn-ra-targets-S1.json",
+        "scenario":  {
+                         "id":  "S1",
+                         "label":  "Scenario S1",
+                         "xParam":  "q",
+                         "yParam":  "pd",
+                         "xWindow":  {
+                                         "min":  0,
+                                         "max":  1
+                                     },
+                         "yWindow":  {
+                                         "min":  0,
+                                         "max":  1
+                                     },
+                         "constants":  {
+                                           "pd":  0.8,
+                                           "q":  0.8,
+                                           "alpha":  0.1,
+                                           "R":  0.35,
+                                           "ell":  0.05,
+                                           "Cop":  0.1,
+                                           "B":  1,
+                                           "S":  1,
+                                           "Tb":  1,
+                                           "mu":  0,
+                                           "lambda":  1
+                                       },
+                         "targets":  [
+                                         0.12
+                                     ],
+                         "models":  [
+                                        "neutral"
+                                    ],
+                         "createdAt":  "2026-12-09T19:16:28.787Z"
+                     }
+    },
+    {
+        "fixtureId":  "R9",
+        "sourceFile":  "overlay-rn-ra-targets-S2.json",
+        "scenario":  {
+                         "xParam":  "q",
+                         "yParam":  "pd",
+                         "xWindow":  {
+                                         "min":  0,
+                                         "max":  1
+                                     },
+                         "yWindow":  {
+                                         "min":  0,
+                                         "max":  1
+                                     },
+                         "constants":  {
+                                           "pd":  0.8,
+                                           "q":  0.8,
+                                           "alpha":  0.1,
+                                           "R":  0.35,
+                                           "ell":  0.05,
+                                           "Cop":  0.1,
+                                           "B":  1,
+                                           "S":  1,
+                                           "Tb":  1,
+                                           "mu":  0,
+                                           "lambda":  1
+                                       },
+                         "targets":  [
+                                         0.12,
+                                         0.13,
+                                         0.14
+                                     ],
+                         "models":  [
+                                        "neutral",
+                                        "averse"
+                                    ],
+                         "createdAt":  "2026-12-09T19:16:29.807Z",
+                         "id":  "S2",
+                         "label":  "Scenario S2"
+                     }
+    },
+    {
+        "fixtureId":  "R10",
+        "sourceFile":  "ra-two-roots-tangent-S2.json",
+        "scenario":  {
+                         "xParam":  "R",
+                         "yParam":  "q",
+                         "xWindow":  {
+                                         "min":  0.01,
+                                         "max":  2
+                                     },
+                         "yWindow":  {
+                                         "min":  0,
+                                         "max":  1
+                                     },
+                         "constants":  {
+                                           "pd":  1,
+                                           "q":  0.8,
+                                           "alpha":  0,
+                                           "R":  0.35,
+                                           "ell":  0,
+                                           "Cop":  0.5,
+                                           "B":  1,
+                                           "S":  1,
+                                           "Tb":  1,
+                                           "mu":  0,
+                                           "lambda":  2
+                                       },
+                         "targets":  [
+                                         0.2
+                                     ],
+                         "models":  [
+                                        "averse"
+                                    ],
+                         "createdAt":  "2026-12-09T19:16:43.971Z",
+                         "id":  "S2",
+                         "label":  "Scenario S2"
+                     }
+    },
+    {
+        "fixtureId":  "R11",
+        "sourceFile":  "side-by-side-three-pairs-S1.json",
+        "scenario":  {
+                         "id":  "S1",
+                         "label":  "Scenario S1",
+                         "xParam":  "q",
+                         "yParam":  "pd",
+                         "xWindow":  {
+                                         "min":  0,
+                                         "max":  1
+                                     },
+                         "yWindow":  {
+                                         "min":  0,
+                                         "max":  1
+                                     },
+                         "constants":  {
+                                           "pd":  0.8,
+                                           "q":  0.8,
+                                           "alpha":  0.1,
+                                           "R":  0.35,
+                                           "ell":  0.05,
+                                           "Cop":  0.1,
+                                           "B":  1,
+                                           "S":  1,
+                                           "Tb":  1,
+                                           "mu":  0,
+                                           "lambda":  1
+                                       },
+                         "targets":  [
+                                         0.12
+                                     ],
+                         "models":  [
+                                        "neutral"
+                                    ],
+                         "createdAt":  "2026-12-09T19:16:28.787Z"
+                     }
+    },
+    {
+        "fixtureId":  "R12",
+        "sourceFile":  "side-by-side-three-pairs-S2.json",
+        "scenario":  {
+                         "xParam":  "q",
+                         "yParam":  "pd",
+                         "xWindow":  {
+                                         "min":  0,
+                                         "max":  1
+                                     },
+                         "yWindow":  {
+                                         "min":  0,
+                                         "max":  1
+                                     },
+                         "constants":  {
+                                           "pd":  0.8,
+                                           "q":  0.8,
+                                           "alpha":  0.1,
+                                           "R":  0.35,
+                                           "ell":  0.05,
+                                           "Cop":  0.1,
+                                           "B":  1,
+                                           "S":  1,
+                                           "Tb":  1,
+                                           "mu":  0,
+                                           "lambda":  1
+                                       },
+                         "targets":  [
+                                         0.12,
+                                         0.13,
+                                         0.14
+                                     ],
+                         "models":  [
+                                        "neutral",
+                                        "averse"
+                                    ],
+                         "createdAt":  "2026-12-09T19:16:29.807Z",
+                         "id":  "S2",
+                         "label":  "Scenario S2"
+                     }
+    },
+    {
+        "fixtureId":  "R13",
+        "sourceFile":  "side-by-side-three-pairs-S3.json",
+        "scenario":  {
+                         "xParam":  "q",
+                         "yParam":  "pd",
+                         "xWindow":  {
+                                         "min":  0,
+                                         "max":  1
+                                     },
+                         "yWindow":  {
+                                         "min":  0,
+                                         "max":  1
+                                     },
+                         "constants":  {
+                                           "pd":  0.8,
+                                           "q":  0.8,
+                                           "alpha":  0.1,
+                                           "R":  0.25,
+                                           "ell":  0.05,
+                                           "Cop":  0.1,
+                                           "B":  1,
+                                           "S":  1,
+                                           "Tb":  1,
+                                           "mu":  0,
+                                           "lambda":  1
+                                       },
+                         "targets":  [
+                                         0.12,
+                                         0.13,
+                                         0.14
+                                     ],
+                         "models":  [
+                                        "neutral",
+                                        "averse"
+                                    ],
+                         "createdAt":  "2026-12-09T19:16:32.810Z",
+                         "id":  "S3",
+                         "label":  "Scenario S3"
+                     }
+    },
+    {
+        "fixtureId":  "R14",
+        "sourceFile":  "side-by-side-three-pairs-S4.json",
+        "scenario":  {
+                         "xParam":  "q",
+                         "yParam":  "alpha",
+                         "xWindow":  {
+                                         "min":  0,
+                                         "max":  1
+                                     },
+                         "yWindow":  {
+                                         "min":  0,
+                                         "max":  1
+                                     },
+                         "constants":  {
+                                           "pd":  0.8,
+                                           "q":  0.8,
+                                           "alpha":  0.1,
+                                           "R":  0.25,
+                                           "ell":  0.05,
+                                           "Cop":  0.1,
+                                           "B":  1,
+                                           "S":  1,
+                                           "Tb":  1,
+                                           "mu":  0,
+                                           "lambda":  1
+                                       },
+                         "targets":  [
+                                         0.12,
+                                         0.13,
+                                         0.14
+                                     ],
+                         "models":  [
+                                        "neutral",
+                                        "averse"
+                                    ],
+                         "createdAt":  "2026-12-09T19:16:37.042Z",
+                         "id":  "S4",
+                         "label":  "Scenario S4"
+                     }
+    },
+    {
+        "fixtureId":  "R15",
+        "sourceFile":  "side-by-side-three-pairs-S5.json",
+        "scenario":  {
+                         "xParam":  "pd",
+                         "yParam":  "alpha",
+                         "xWindow":  {
+                                         "min":  0,
+                                         "max":  1
+                                     },
+                         "yWindow":  {
+                                         "min":  0,
+                                         "max":  1
+                                     },
+                         "constants":  {
+                                           "pd":  0.8,
+                                           "q":  0.8,
+                                           "alpha":  0.1,
+                                           "R":  0.25,
+                                           "ell":  0.05,
+                                           "Cop":  0.1,
+                                           "B":  1,
+                                           "S":  1,
+                                           "Tb":  1,
+                                           "mu":  0,
+                                           "lambda":  1
+                                       },
+                         "targets":  [
+                                         0.12,
+                                         0.13,
+                                         0.14
+                                     ],
+                         "models":  [
+                                        "neutral",
+                                        "averse"
+                                    ],
+                         "createdAt":  "2026-12-09T19:16:38.625Z",
+                         "id":  "S5",
+                         "label":  "Scenario S5"
+                     }
+    }
+]

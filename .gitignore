@@ -1,0 +1,16 @@
+# Local dependencies and build output
+/node_modules/
+/dist/
+*.tsbuildinfo
+/public/source-status.json
+
+# Local verification output and reference material
+/audit/
+/test-results/
+/playwright-report/
+/reference/
+/.agent-memory/
+*.pdf
+*.zip
+*.log
+

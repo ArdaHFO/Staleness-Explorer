@@ -1,0 +1,19 @@
+{
+  "path": "reference/main.pdf",
+  "expectedSha256": "FE7D63893FFD3EA718D73D01682ABDADD205C8A7A776E880D8C7D7368926B1D3",
+  "title": "When to Pay the Ransom? Backup-Aware Economic Thresholds for Ransomware Payment Decisions",
+  "equations": [
+    "(6)",
+    "(7)",
+    "(8)",
+    "(10)",
+    "(11)",
+    "(13)",
+    "(14)",
+    "(16)",
+    "(17)",
+    "(19)"
+  ],
+  "referenceNote": "Expected SHA-256 is a documented reference from the delivered working version, not a hash auto-derived from the current file. A different hash is reported as different-version and is not silently approved.",
+  "page2FlowchartUsed": false
+}
